@@ -14,18 +14,3 @@ updates:
       major:
         update-types:
           - major
-  # Temporary: live trial for lucas42/.github#77
-  - package-ecosystem: github-actions
-    directory: /
-    target-branch: trial-77-required
-    schedule:
-      interval: weekly
-    ignore:
-      - dependency-name: "lucas42/*"
-  - package-ecosystem: github-actions
-    directory: /
-    target-branch: trial-77-none
-    schedule:
-      interval: weekly
-    ignore:
-      - dependency-name: "lucas42/*"
