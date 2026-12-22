@@ -1,0 +1,12 @@
+name: Trial gate
+on:
+  pull_request:
+    branches: [trial-70-required, trial-70-open]
+permissions:
+  contents: read
+jobs:
+  trial-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: sh ./trial-gate.sh
