@@ -129,3 +129,5 @@ Smoke test code-reviewer run 51241636583
 Smoke test code-reviewer run 51241911770
 
 Smoke test code-reviewer run 51242728503-1
+
+Smoke test no-secrets run 51242728503-2
