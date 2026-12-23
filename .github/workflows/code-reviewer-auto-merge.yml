@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   auto-merge:
-    uses: lucas42/.github/.github/workflows/reusable-code-reviewer-auto-merge.yml@v1.34.0
+    # @main on purpose: the smoke tests must run new code before it's tagged.
+    uses: lucas42/.github/.github/workflows/reusable-code-reviewer-auto-merge.yml@main
     secrets:
       LUCOS_CI_APP_ID: ${{ secrets.LUCOS_CI_APP_ID }}
       LUCOS_CI_PRIVATE_KEY: ${{ secrets.LUCOS_CI_PRIVATE_KEY }}
