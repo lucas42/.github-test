@@ -14,11 +14,3 @@ updates:
       major:
         update-types:
           - major
-  - package-ecosystem: docker
-    directory: /dependabot-test-patch
-    schedule:
-      interval: weekly
-  - package-ecosystem: docker
-    directory: /dependabot-test-prerelease
-    schedule:
-      interval: weekly
